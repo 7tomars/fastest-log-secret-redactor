@@ -8,6 +8,9 @@ Scrubs API keys, email addresses and 16-digit card numbers from a log stream in 
 
 ## Run it
 
+The whole program is the single file `main.ts` at the repo root — no build
+step and no other source files needed:
+
 ```sh
 node main.ts
 ```
